@@ -27,7 +27,7 @@ export const DEFAULT_PHOTOS = [
   { src: './assets/photos/photo_08.jpg', art: 'lantern',   caption: 'Memory #8',    wish: '孙怡是最棒的队长 ' },
   { src: './assets/photos/photo_09.jpg', art: 'fireplace', caption: 'Memory #9',   wish: '我愛你寶貝謝謝你的出現' },
   { src: './assets/photos/photo_10.jpg', art: 'ornament',  caption: 'Memory #10',     wish: '你要看人家要不要亲我我是可以啦' },
-  { src: './assets/photos/photo_11.jpg', art: 'forest',    caption: 'Memory #11',  wish: '麦什么浪我不要了孙怡' },
+  { src: './assets/photos/photo_11.jpg', art: 'forest',    caption: 'Memory #11',  wish: '麦什么浪,我不要了,孙怡' },
   { src: './assets/photos/photo_12.jpg', art: 'fireworks', caption: 'Memory #12',    wish: '救救语晨吧' },
   { src: './assets/photos/photo_13.jpg', art: 'cabin',     caption: 'Memory #13',        wish: '这是怡晨，好吃的' },
   { src: './assets/photos/photo_14.jpg', art: 'snowglobe', caption: 'Memory #14',        wish: '语晨准' },
