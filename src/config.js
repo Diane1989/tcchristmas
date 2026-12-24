@@ -17,22 +17,22 @@ export const BRAND_CONFIG = {
  * (`art`) keep cards rendering cleanly while images load.
  */
 export const DEFAULT_PHOTOS = [
-  { src: './assets/photos/photo_01.jpg', art: 'cabin',     caption: 'Alpine Cabin',      wish: '迟到了🥺以美食赔罪可以吗这只漂亮的小🦋' },
-  { src: './assets/photos/photo_02.jpg', art: 'aurora',    caption: 'Nordic Aurora',     wish: '语晨语晨，与你同行' },
-  { src: './assets/photos/photo_03.jpg', art: 'cocoa',     caption: 'Spiced Cocoa',      wish: 'To主人：我的寶貝孫怡，先祝你33歲生日快樂，送你香水是因為當我不在身邊的時候可以隨時噴一下，那就是我的味道。好啦我愛你，三公都在一起很幸福，也很開心你的生日能陪你度過' },
-  { src: './assets/photos/photo_04.jpg', art: 'cabin',     caption: 'Gingerbread House', wish: '想要一直拥抱你那温暖的背面' },
-  { src: './assets/photos/photo_05.jpg', art: 'reindeer',  caption: 'Starlight Deer',    wish: '非江语晨莫属' },
-  { src: './assets/photos/photo_06.jpg', art: 'snowglobe', caption: 'Crystal Globe',     wish: '你好美 超美' },
-  { src: './assets/photos/photo_07.jpg', art: 'wreath',    caption: 'Holly Wreath',      wish: '“抱抱”“親親”' },
-  { src: './assets/photos/photo_08.jpg', art: 'lantern',   caption: 'Winter Lantern',    wish: '孙怡是最棒的队长 ' },
-  { src: './assets/photos/photo_09.jpg', art: 'fireplace', caption: 'Hearthside Glow',   wish: '我愛你寶貝謝謝你的出現' },
-  { src: './assets/photos/photo_10.jpg', art: 'ornament',  caption: 'Gilded Bauble',     wish: '你要看人家要不要亲我我是可以啦' },
-  { src: './assets/photos/photo_11.jpg', art: 'forest',    caption: 'Christmas Market',  wish: '我要选队长 他说那麦浪我说麦什么浪我不要了孙怡' },
-  { src: './assets/photos/photo_12.jpg', art: 'fireworks', caption: 'Midnight Spark',    wish: '救救语晨吧，Merry Christmas & Happy New Year!' },
-  { src: './assets/photos/photo_13.jpg', art: 'cabin',     caption: 'Memory #13',        wish: '' },
-  { src: './assets/photos/photo_14.jpg', art: 'snowglobe', caption: 'Memory #14',        wish: '' },
-  { src: './assets/photos/photo_15.jpg', art: 'aurora',    caption: 'Memory #15',        wish: '' },
-  { src: './assets/photos/photo_16.jpg', art: 'wreath',    caption: 'Memory #16',        wish: '' },
+  { src: './assets/photos/photo_01.jpg', art: 'cabin',     caption: 'Memory #1',      wish: '迟到了🥺以美食赔罪可以吗这只漂亮的小🦋' },
+  { src: './assets/photos/photo_02.jpg', art: 'aurora',    caption: 'Memory #2',     wish: '语晨语晨，与你同行' },
+  { src: './assets/photos/photo_03.jpg', art: 'cocoa',     caption: 'Memory #3',      wish: 'To主人：我的寶貝孫怡，先祝你33歲生日快樂，送你香水是因為當我不在身邊的時候可以隨時噴一下，那就是我的味道。好啦我愛你，三公都在一起很幸福，也很開心你的生日能陪你度過' },
+  { src: './assets/photos/photo_04.jpg', art: 'cabin',     caption: 'Memory #4', wish: '想要一直拥抱你那温暖的背面' },
+  { src: './assets/photos/photo_05.jpg', art: 'reindeer',  caption: 'Memory #5',    wish: '非江语晨莫属' },
+  { src: './assets/photos/photo_06.jpg', art: 'snowglobe', caption: 'Memory #6',     wish: '你好美 超美' },
+  { src: './assets/photos/photo_07.jpg', art: 'wreath',    caption: 'Memory #7',      wish: '“抱抱”“親親”' },
+  { src: './assets/photos/photo_08.jpg', art: 'lantern',   caption: 'Memory #8',    wish: '孙怡是最棒的队长 ' },
+  { src: './assets/photos/photo_09.jpg', art: 'fireplace', caption: 'Memory #9',   wish: '我愛你寶貝謝謝你的出現' },
+  { src: './assets/photos/photo_10.jpg', art: 'ornament',  caption: 'Memory #10',     wish: '你要看人家要不要亲我我是可以啦' },
+  { src: './assets/photos/photo_11.jpg', art: 'forest',    caption: 'Memory #11',  wish: '我要选队长 他说那麦浪我说麦什么浪我不要了孙怡' },
+  { src: './assets/photos/photo_12.jpg', art: 'fireworks', caption: 'Memory #12',    wish: '救救语晨吧' },
+  { src: './assets/photos/photo_13.jpg', art: 'cabin',     caption: 'Memory #13',        wish: '这是怡晨，好吃的' },
+  { src: './assets/photos/photo_14.jpg', art: 'snowglobe', caption: 'Memory #14',        wish: '语晨准' },
+  { src: './assets/photos/photo_15.jpg', art: 'aurora',    caption: 'Memory #15',        wish: '我不知道这什么香水，这语晨送的' },
+  { src: './assets/photos/photo_16.jpg', art: 'wreath',    caption: 'Memory #16',        wish: '爱上一个人就不怕付出自己的一生' },
 ];
 
 export const THEMES = {
