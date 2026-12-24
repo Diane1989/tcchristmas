@@ -956,6 +956,11 @@ body[data-theme='cyber'] .title-text {
 }
 
 /* Festive Christmas Entry Landing Screen */
+/* Utility: permanently hide optional controls */
+.is-hidden {
+  display: none !important;
+}
+
 .entry-screen {
   position: fixed;
   inset: 0;
